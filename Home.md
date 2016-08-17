@@ -1,5 +1,7 @@
 # Hi!
 
+![WeHaus Logo](https://app.wehaus.com/uploads/company/logo/1/Logo-WH-nuevo-App.png)
+
 Welcome to our NodeJS and API Client Repo. Here you'll find all the information you need to get up and running. In case of doubt please email us at doubts@wehaus.com 
 
 **Follow us on the web:**
@@ -71,27 +73,27 @@ With an instance of WeHaus and the endpoint number. It has to be created on the 
 
 Any device that sends floating point data.
 
-## AlarmDevice (WIP)
+## AlarmDevice
 
 Any device that sends logical status data. 
 
-## GeoSensorDevice (WIP)
+## GeoSensorDevice
 
 Device that sends geo referecial data.
 
-## ActionDevice (WIP)
+## ActionDevice
 
 Device that receives actions.
 
-## ToggableDevice (WIP)
+## ToggableDevice
 
 Device that receives actions and has an ON action and OFF action. Extends ActionDevice.
 
-## LevelDevice (WIP)
+## LevelDevice
 
 Device that receives actions with a level from 0 to 255. Extends ToggableDevice, OFF = 0, ON = 255.
 
-## ComposietDevice (WIP)
+## ComposietDevice
 
 Device that receives actions with an object as parameter. Extends ActionDevice.
 
@@ -138,3 +140,8 @@ Send an action to a device. Only works with actuable devices and not with sensor
 
 Send data from a device.
 
+# License
+
+Apache 2.0 
+
+![Apache](http://www.apache.org/img/asf_logo.png)
